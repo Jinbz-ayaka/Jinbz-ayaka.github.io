@@ -25,7 +25,7 @@ const render = (posts, keyword = "") => {
     <article class="post-card search-card">
       <div>
         ${post.type === "say"
-          ? `<a class="category" href="/say/">说说</a>`
+          ? `<a class="category" href="/say/">空间</a>`
           : (post.categories ?? []).slice(0, 1).map((category) => `<a class="category" href="/categories/${encodeURIComponent(category)}/">${escapeHtml(category)}</a>`).join("")}
         <h2><a href="${post.permalink}">${escapeHtml(post.title)}</a></h2>
         <p>${escapeHtml(post.description)}</p>

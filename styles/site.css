@@ -432,7 +432,7 @@ time {
   border-top: 1px solid var(--line);
 }
 
-/* ---- 说说: 一条一行的信息流 ---- */
+/* ---- 空间: 一条一行的信息流 ---- */
 .say-wall {
   display: flex;
   align-items: flex-start;
@@ -510,7 +510,7 @@ time {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 0.8rem;
-  /* 图片区不跟着整行铺满, 否则单图会顶到 400px 高, 一条说说占掉整屏 */
+  /* 图片区不跟着整行铺满, 否则单图会顶到 400px 高, 一条空间占掉整屏 */
   max-width: 52rem;
   margin-top: 1.6rem;
 }
