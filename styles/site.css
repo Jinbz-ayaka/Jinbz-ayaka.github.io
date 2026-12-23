@@ -175,15 +175,17 @@ time {
 
 .math-inline svg {
   display: inline-block;
+  overflow: visible;
 }
 
 .math-display {
   max-width: 100%;
-  margin: 1.6em auto;
+  margin: 0.3em auto;
   text-align: center;
   overflow-x: auto;
   overflow-y: hidden;
-  padding: 0.2em 0;
+  padding: 0.3em 0;
+  line-height: 1.2;
 }
 
 .math-display .math-svg {
@@ -197,6 +199,7 @@ time {
   max-width: 100%;
   height: auto;
   vertical-align: middle;
+  overflow: visible;
 }
 
 .math-error {
